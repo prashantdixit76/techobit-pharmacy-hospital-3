@@ -1,17 +1,11 @@
-# TechoBit Pharmacy Website — Hospital Design 3
+# techobit-pharmacy-hospital-3
 
-A demo website for a hospital-attached pharmacy, designed and developed by **TechoBit Technology, Mathura**.
+Demo Hospital Pharmacy website design by **TechoBit Technology** — multi-page website:
+Home, About Us, Stock List, Licence & Pharmacist, Services, Price List (PTR/PTC), FAQ and Contact.
 
-## About this design
+- "Your Business Name" placeholder branding with sample licence, pharmacist, stock and PTR/PTC price data
+- Weekly updated, searchable medicine stock list
+- Mobile-first responsive design with sticky Call / WhatsApp bar
+- Professional English content, no online medicine selling
 
-- Category: Hospital Pharmacy
-- Fully mobile-responsive layout with a sticky Call / WhatsApp bar
-- Sections for drug licence details, registered pharmacist profiles, searchable medicine stock list with update date, PTR / PTC price list, services, counter QR code, location and contact details
-
-## Note
-
-This is a **demo website**. "Your Business Name", licence numbers, pharmacist details, stock items, prices and all other content shown are sample data for presentation purposes only.
-
-## Contact
-
-TechoBit Technology — techobittechnology.com
+All names, numbers, stock and prices are sample data for design demonstration only.
